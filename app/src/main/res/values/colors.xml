@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App Theme Colors -->
+    <color name="primary_color">#e53e3e</color>
+    <color name="primary_dark">#c53030</color>
+    <color name="secondary_color">#3182ce</color>
+    <color name="secondary_dark">#2c5282</color>
+
+    <!-- Emergency Colors -->
+    <color name="emergency_red">#e53e3e</color>
+    <color name="emergency_red_dark">#c53030</color>
+    <color name="success_green">#38a169</color>
+    <color name="success_green_dark">#2f855a</color>
+
+    <!-- Background Colors -->
+    <color name="background_dark">#1a1a1a</color>
+    <color name="background_light">#f7fafc</color>
+    <color name="card_background">#ffffff</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#2d3748</color>
+    <color name="text_secondary">#4a5568</color>
+    <color name="text_light">#a0aec0</color>
+    <color name="text_white">#ffffff</color>
+
+    <!-- Button Colors -->
+    <color name="button_primary">#e53e3e</color>
+    <color name="button_secondary">#4a5568</color>
+    <color name="button_success">#38a169</color>
+    <color name="button_info">#3182ce</color>
+
+    <!-- Border Colors -->
+    <color name="border_light">#e2e8f0</color>
+    <color name="border_medium">#cbd5e0</color>
+</resources>
